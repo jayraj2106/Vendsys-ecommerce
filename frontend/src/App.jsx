@@ -1,15 +1,7 @@
-import ProductCard from "./components/ProductCard";
+import Products from "./pages/Products";
 
 function App() {
-    return (
-        <div>
-            <h1>Vendsys</h1>
-            <ProductCard
-             name="iPhone" 
-             price = {999}
-            />
-        </div>
-    );
+    return <Products />;
 }
 
 export default App;
