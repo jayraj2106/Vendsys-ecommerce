@@ -8,7 +8,7 @@
 /* Grid layout */
 .cart-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(160px, 200px));
+    grid-template-columns: repeat(auto-fit, minmax(160px, 180px));
     gap: 10px;
     width: 100%;
     padding: 10px;
