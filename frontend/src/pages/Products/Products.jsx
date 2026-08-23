@@ -1,5 +1,7 @@
+import "./Products.css";
 import { useEffect, useState } from "react";
-import { getProducts } from "../api/products";
+import { getProducts } from "../../api/products";
+import ProductGrid from "../../components/ProductGrid/ProductGrid";
 
 function Products() {
     const [products, setProducts] = useState([]);
@@ -29,13 +31,8 @@ function Products() {
     return (
         <div>
             <h1>Products</h1>
-
-            {products.map((product) => (
-                <div key={product.id}>
-                    <h2>{product.name}</h2>
-                    <p>₹{product.price}</p>
-                </div>
-            ))}
+            
+            <ProductGrid products={products} />
         </div>
     );
 }
